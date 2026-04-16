@@ -1,0 +1,51 @@
+name: Question / discussion
+description: Ask a question or start a discussion about ncryde
+title: "[Question]: "
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for questions, clarification, and discussion.
+
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe your goal or what you are trying to understand
+      placeholder: Explain the context for your question
+    validations:
+      required: true
+
+  - type: textarea
+    id: checked
+    attributes:
+      label: What have you checked already?
+      description: Mention docs, code, previous issues, or experiments you already reviewed
+      placeholder: Describe what you have already tried or read
+    validations:
+      required: true
+
+  - type: textarea
+    id: unclear
+    attributes:
+      label: What is unclear?
+      description: State the exact question or unclear area
+      placeholder: Ask the question clearly
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add logs, screenshots, code snippets, links, or examples if helpful
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched for existing issues before opening this question
+          required: true

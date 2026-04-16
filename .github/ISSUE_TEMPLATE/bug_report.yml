@@ -1,0 +1,95 @@
+name: Bug report
+description: Report a bug or incorrect behavior in ncryde
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug.
+
+        Please be specific and include enough detail to reproduce the problem.
+        Incomplete reports may be closed if they cannot be acted on.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: A short description of the bug
+      placeholder: Briefly describe the problem
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_behavior
+    attributes:
+      label: Current behavior
+      description: What is happening right now?
+      placeholder: Describe the actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+      placeholder: Describe the expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps needed to reproduce the issue
+      placeholder: |
+        1. Run ...
+        2. Execute ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: minimal_reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Provide the smallest reproducible example if possible
+      placeholder: Include commands, config, input, or sample data
+
+  - type: input
+    id: ncryde_version
+    attributes:
+      label: ncryde version
+      placeholder: e.g. 0.0.1
+
+  - type: input
+    id: go_version
+    attributes:
+      label: Go version
+      placeholder: e.g. go1.26.1
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: e.g. macOS 15, Ubuntu 24.04, Windows 11
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, errors, or screenshots
+      description: Paste logs or add screenshots if relevant
+      placeholder: Add relevant output here
+      render: shell
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched for existing issues before opening this report
+          required: true
+        - label: I can reproduce this issue consistently
+          required: true

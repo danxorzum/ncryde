@@ -1,0 +1,67 @@
+name: Feature request
+description: Propose a new feature or enhancement for ncryde
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing an improvement.
+
+        Please explain the problem first, not only the solution you have in mind.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What problem are you trying to solve?
+      placeholder: Describe the limitation, pain point, or missing capability
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed solution
+      description: What do you want to happen?
+      placeholder: Describe the feature or behavior you want
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What alternatives did you consider?
+      placeholder: List other approaches, workarounds, or tradeoffs
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case
+      description: Why is this useful? Who benefits from it?
+      placeholder: Describe the practical use case
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and impact
+      description: What parts of the project might be affected?
+      placeholder: Mention commands, APIs, docs, UX, compatibility, etc.
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add references, examples, screenshots, or related links
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched for existing issues before opening this request
+          required: true

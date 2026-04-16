@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Project README
+    url: https://github.com/danxorzum/ncryde/blob/main/README.md
+    about: Read the main project documentation first
+  - name: Contribution guide
+    url: https://github.com/danxorzum/ncryde/blob/main/CONTRIBUTING.md
+    about: Review contribution rules and the issue-first workflow
+  - name: Trademark policy
+    url: https://github.com/danxorzum/ncryde/blob/main/TRADEMARK.md
+    about: Review the project's name, logo, and branding policy
